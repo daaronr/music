@@ -546,6 +546,11 @@ export default function App() {
           feedback form above, or email {LINKS.email}.
         </p>
         <p>
+          <a href="https://github.com/daaronr/music/tree/main/blues-app">Source code</a>{' · '}
+          <a href="https://github.com/daaronr/music/blob/main/CODE_OF_CONDUCT.md">Code of Conduct</a>{' · '}
+          <a href="https://www.netlify.com/">This site is powered by Netlify</a>
+        </p>
+        <p>
           Privacy: the page counts visits and which features get used (no cookies, no IP addresses, nothing personal), and skips even
           that if your browser sends Do Not Track. The videos load from YouTube (its no-cookie player) only when you press play.
         </p>
