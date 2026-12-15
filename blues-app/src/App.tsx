@@ -539,6 +539,7 @@ export default function App() {
           Made by David Reinstein. Progressions transcribed from a printed chart of 18 blues progressions in F. Samples: Splendid
           Grand Piano; 1958 Otto Rubner double bass, pizzicato (D. Smolken); cymbals from the Versilian Community Sample Library; via
           smplr.{' '}
+          <a href="https://reinstein-jazz-practice-room.netlify.app/">Jazz Practice Room</a>{' · '}
           <a href="https://projects.davidreinstein.org/">More projects by David Reinstein</a>
         </p>
         <p>
